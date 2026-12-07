@@ -8,26 +8,27 @@ import requests
 # [상단 고정 영역 1] 유저 목록 (총 18명)
 # =====================================================================
 FIXED_ACCOUNTS = [
-    {"player_id": "PusOwtcLJcV03wn8RjtoECrhB1CA"},
-    {"player_id": "Ehqg9VFIColuEZ0YriFCndrkjqxC"},
-    {"player_id": "etltqmR2t7nHhsA4Zlj69eIBMgHw"},
-    {"player_id": "Cpt2bVRCBN8sPB0X4kanLhbmUQnB"},
-    {"player_id": "mKmcEKX8iEn3uyL7ay9QBupYfGVw"},
-    {"player_id": "0MnF3UKYBXPloeubzu5wqFbNircx"},
-    {"player_id": "SCk8Uc6IpSZPRH8a1fgfDe97fvD2"},
-    {"player_id": "7khxgIvJmnNZHSAitTS1fORtb5Au"},
-    {"player_id": "3e8KsPLnWGbBMdvywp6sPlfZ3iwr"},
-    {"player_id": "PMJDQNNjcUGwB1zFa7gmOccepBDq"},
-    {"player_id": "jX6vzhEGdaVhgYsrtpX3AgAQxOOW"},
-    {"player_id": "ONSm7j4CrpFGUKjWUvxpmvAPvt55"},
-    {"player_id": "LNmItELQHMJkpwagKNa6ev44UmLd"},
-    {"player_id": "lDQjbL4M6f47NtjWsM1clWtlH0dQ"},
-    {"player_id": "YAfE5fsF4tEeTxiqD7syZxIv3G2x"},
-    {"player_id": "BJw4fxytlnQTCxquBX5psPIfMt3K"},
-    {"player_id": "IcYEucZP6I5xDDD7Jffp0QrWtIaO"},
-    {"player_id": "Q6Sm1JxFUvTBse6EAsJr9wvdYeE2"},
-    {"player_id": "8NxmY2BVpxKeIX171RF4hc4fNpu7"},
-    {"player_id": "cyAlEsRMB1Dbcr6HWRzM9K5zTPDz"},
+    {"player_id": "PusOwtcLJcV03wn8RjtoECrhB1CA"},  # 1
+    {"player_id": "Ehqg9VFIColuEZ0YriFCndrkjqxC"},  # 2
+    {"player_id": "etltqmR2t7nHhsA4Zlj69eIBMgHw"},  # 3
+    {"player_id": "Cpt2bVRCBN8sPB0X4kanLhbmUQnB"},  # 4
+    {"player_id": "mKmcEKX8iEn3uyL7ay9QBupYfGVw"},  # 5
+    {"player_id": "0MnF3UKYBXPloeubzu5wqFbNircx"},  # 6
+    {"player_id": "SCk8Uc6IpSZPRH8a1fgfDe97fvD2"},  # 7
+    {"player_id": "7khxgIvJmnNZHSAitTS1fORtb5Au"},  # 8
+    {"player_id": "3e8KsPLnWGbBMdvywp6sPlfZ3iwr"},  # 9
+    {"player_id": "PMJDQNNjcUGwB1zFa7gmOccepBDq"},  # 10
+    {"player_id": "jX6vzhEGdaVhgYsrtpX3AgAQxOOW"},  # 11
+    {"player_id": "ONSm7j4CrpFGUKjWUvxpmvAPvt55"},  # 12
+    {"player_id": "LNmItELQHMJkpwagKNa6ev44UmLd"},  # 13
+    {"player_id": "lDQjbL4M6f47NtjWsM1clWtlH0dQ"},  # 14
+    {"player_id": "YAfE5fsF4tEeTxiqD7syZxIv3G2x"},  # 15
+    {"player_id": "BJw4fxytlnQTCxquBX5psPIfMt3K"},  # 16
+    {"player_id": "IcYEucZP6I5xDDD7Jffp0QrWtIaO"},  # 17
+    {"player_id": "Q6Sm1JxFUvTBse6EAsJr9wvdYeE2"},  # 18
+    {"player_id": "8NxmY2BVpxKeIX171RF4hc4fNpu7"},  # 19
+    {"player_id": "cyAlEsRMB1Dbcr6HWRzM9K5zTPDz"},  # 20
+    {"player_id": "IdZxF9nQ63Y9GNQQAKvRipdkmPpV"},  # 21 (오늘 추가)
 ]
 
 # =====================================================================
