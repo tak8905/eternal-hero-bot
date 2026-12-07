@@ -28,7 +28,7 @@ FIXED_ACCOUNTS = [
     {"player_id": "Q6Sm1JxFUvTBse6EAsJr9wvdYeE2"},  # 18
     {"player_id": "8NxmY2BVpxKeIX171RF4hc4fNpu7"},  # 19
     {"player_id": "cyAlEsRMB1Dbcr6HWRzM9K5zTPDz"},  # 20
-    {"player_id": "IdZxF9nQ63Y9GNQQAKvRipdkmPpV"},  # 21 (오늘 추가)
+    {"player_id": "IdZxF9nQ63Y9GNQQAKvRipdkmPpV"},  # 21 (2026-12-07 추가)
 ]
 
 # =====================================================================
