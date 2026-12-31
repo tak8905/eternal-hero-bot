@@ -26,9 +26,8 @@ FIXED_ACCOUNTS = [
     {"player_id": "BJw4fxytlnQTCxquBX5psPIfMt3K"},  # 16
     {"player_id": "IcYEucZP6I5xDDD7Jffp0QrWtIaO"},  # 17
     {"player_id": "Q6Sm1JxFUvTBse6EAsJr9wvdYeE2"},  # 18
-    {"player_id": "cyAlEsRMB1Dbcr6HWRzM9K5zTPDz"},  # 19
-    {"player_id": "IdZxF9nQ63Y9GNQQAKvRipdkmPpV"},  # 20 (2026-12-11 수정)
-    {"player_id": "1QnEbkbqkIYS9oQXo6Zc4A3TunA6"},  # 21 (2026-12-18 추가)
+    {"player_id": "IdZxF9nQ63Y9GNQQAKvRipdkmPpV"},  # 19 (2026-12-11 수정)
+    {"player_id": "1QnEbkbqkIYS9oQXo6Zc4A3TunA6"},  # 20 (2026-12-18 추가)
 ]
 
 # =====================================================================
